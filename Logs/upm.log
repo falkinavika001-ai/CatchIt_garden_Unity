@@ -1,0 +1,43 @@
+[2026-12-06T17:07:46.533Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 17112 --ipc-path Unity-Upm-17112 -l 2 --log-file C:\\Users\\1\\CatchIt/Logs/upm.log
+[2026-12-06T17:07:46.535Z][INFO] Detected environment variables:
+  HTTPS_PROXY=http://127.0.0.1:10809
+  HTTP_PROXY=http://127.0.0.1:10809
+  NO_PROXY=localhost,127.0.0.1,::1
+[2026-12-06T17:07:46.567Z][INFO] IPC server started (IPC path=Unity-Upm-17112).
+[2026-12-06T17:07:46.567Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-17112.
+[2026-12-06T17:07:57.413Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:07:57.530Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-06T17:07:57.540Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:07:57.702Z][INFO] config:project:get-registries --> 200 (172 ms)
+[2026-12-06T17:07:58.378Z][INFO] project:list-packages --> 200 (965 ms)
+[2026-12-06T17:07:58.383Z][INFO] project:list-packages --> 200 (843 ms)
+[2026-12-06T17:08:10.767Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:10.814Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:11.057Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:11.188Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-06T17:08:11.311Z][INFO] config:project:get-registries --> 200 (123 ms)
+[2026-12-06T17:08:11.324Z][INFO] project:list-packages --> 200 (557 ms)
+[2026-12-06T17:08:11.403Z][INFO] project:list-packages --> 200 (589 ms)
+[2026-12-06T17:08:11.532Z][INFO] project:list-packages --> 200 (475 ms)
+[2026-12-06T17:08:14.507Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:14.769Z][INFO] project:list-packages --> 200 (262 ms)
+[2026-12-06T17:08:17.631Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:25.780Z][INFO] project:list-packages --> 200 (8149 ms)
+[2026-12-06T17:08:46.751Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:46.904Z][INFO] project:list-packages --> 200 (153 ms)
+[2026-12-06T17:08:47.065Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-06T17:08:47.149Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-06T17:08:47.154Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-12-06T17:08:47.211Z][INFO] project:list-packages --> 200 (146 ms)

@@ -1,0 +1,714 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 16056)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 2052)
+VBCSCompiler prewarm took 62.57 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-1" at "2026-12-06T17:07:45.51356Z"
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 15690 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-06T17:07:45Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21120, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.0.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              8516836fe4984955aabe7dacf6241e7f
+  Correlation Id:          e949f5f6db06d406667a740fed458e1d
+  External correlation Id: 2929219773322707109
+  Machine Id:              0fGqG0gK5OgEqIaBHoYQ2OR1LnY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-1" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-1-notifications" at "2026-12-06T17:07:45.602199Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token eT4c5-RoTo...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774157316140-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.09s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-projectpath
+C:\Users\1\CatchIt
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-1
+-hubSessionId
+f46d4367-b6da-4297-bf07-984c90869cde
+-accessToken
+eT4c5-RoToQQHOM_5BYkDPFQLPZUHfbGTlA3NiN3K1U005f
+Successfully changed project path to: C:\Users\1\CatchIt
+C:/Users/1/CatchIt
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [18324]  Target information:
+
+Player connection [18324]  * "[IP] 26.9.101.40 [Port] 55504 [Flags] 2 [Guid] 2927991923 [EditorId] 2927991923 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8UII80A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18324]  * "[IP] 172.29.48.1 [Port] 55504 [Flags] 2 [Guid] 2927991923 [EditorId] 2927991923 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8UII80A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18324]  * "[IP] 172.19.0.1 [Port] 55504 [Flags] 2 [Guid] 2927991923 [EditorId] 2927991923 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8UII80A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18324]  * "[IP] 192.168.3.15 [Port] 55504 [Flags] 2 [Guid] 2927991923 [EditorId] 2927991923 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-8UII80A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18324] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18324] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-17112" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: e42f1e9cb2e983a353210cb7653e3dec
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/1/CatchItUnity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 2.72 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/1/CatchIt/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 2050
+[D3D12 Device Filter] Driver Version: 32.0.16.1091
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 3962 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:          NVIDIA
+    VRAM:            3962 MB
+    App VRAM Budget: 3367 MB
+    Driver:          32.0.16.1091
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56112
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.506360 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.561 seconds
+Domain Reload Profiling: 5031ms
+	BeginReloadAssembly (407ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (239ms)
+	initialDomainReloadingComplete (784ms)
+	LoadAllAssembliesAndSetupDomain (2033ms)
+		LoadAssemblies (393ms)
+		TypeCache.Refresh (1868ms)
+			TypeCache.ScanAssembly (1516ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1562ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (127ms)
+			ProcessInitializeOnLoadMethodAttributes (407ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 63 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.visualscripting@1.9.13 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c)
+    com.unity.2d.animation@16.0.1 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.animation@899988b542b9)
+    com.unity.2d.pixel-perfect@6.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.pixel-perfect@a860cb24a0cc)
+    com.unity.2d.psdimporter@15.0.1 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.aseprite@6.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.tooling@4.0.1 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.tooling@4e93af4036ee)
+    com.unity.2d.common@15.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.feature.2d@2.0.2 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.feature.2d@11724ae7e5b5)
+    com.unity.test-framework@1.8.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.timeline@6.6.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.timeline@da5138fccaf6)
+    com.unity.ugui@2.6.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.ugui@ff4f88904a57)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.2d.tilemap@f4c7bd71ac8a)
+    com.unity.mathematics@1.4.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.burst@2.0.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\1\CatchIt\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/1/CatchIt
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 1s788ms
+[711/912    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[904/912    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+*** Tundra build success (1.70 seconds), 2 items updated, 912 evaluated
+AssetDatabase: script compilation time: 2.798415s
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 107.42 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.913 seconds
+Domain Reload Profiling: 3921ms
+	BeginReloadAssembly (484ms)
+		DisableScriptedObjects (76ms)
+		CreateAndSetChildDomain (185ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (2420ms)
+		LoadAssemblies (1909ms)
+		TypeCache.Refresh (392ms)
+			TypeCache.ScanAssembly (378ms)
+		AnalyzeDomain (66ms)
+			BuildScriptInfoCaches (61ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (914ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (133ms)
+			ProcessInitializeOnLoadAttributes (371ms)
+			ProcessInitializeOnLoadMethodAttributes (102ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Starting new worker id: 0 with log in C:/Users/1/CatchIt/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=24ef5d79c47df894d9cbb925bf15de2c): Total: 13.497 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=7460 ms
+		Asset DB Callback time: managed=35 ms, native=43 ms
+		Scripting: domain reloads=1, domain reload time=3087 ms, compile time=2802 ms, other=68 ms
+		Project Asset Count: scripts=1132, non-scripts=1850
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 45.851ms
+	ApplyChangesToAssetFolders: 0.911ms
+	Scan: 431.065ms
+	Collect global state as custom dependencies: 14.025ms
+	CategorizeScriptCompilationAssets: 1105.080ms
+	ProcessAssetsWithTransientArtifactChanges: 90.152ms
+	CategorizeAssets: 34.825ms
+	CompileScripts: 2802.154ms
+	ImportOutOfDateAssets: 1052.572ms (1040.398ms without children)
+		UnloadImportedAssets: 1.456ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.782ms
+		ImportSchedulerStart: 9.930ms
+	PostProcessAllAssets: 35.215ms
+		MonoPostProcessAllAssets: 35.116ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 10.704ms
+			SyncVS.PostprocessSyncProject 4.230ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.166ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.161ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.342ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.292ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.257ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.213ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.196ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.119ms
+	UnloadStreamsBegin: 1.817ms
+	PersistCurrentRevisions: 0.091ms
+	GenerateScriptTypeHashes: 1.957ms
+	GenerateScriptTypeSerializationHashes: 3.735ms
+	Untracked: 7851.958ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Scanning for USB devices : 4.149ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-CatchIt
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/CatchIt.unity'
+	Deserialize:            227.439 ms
+	Integration:            60.037 ms
+	Integration of assets:  5.799 ms
+	Thread Wait Time:       -1.526 ms
+	Total Operation Time:   291.749 ms
+Unloading 5257 unused Assets / (2.7 MB). Loaded Objects now: 7066.
+Memory consumption went from 359.7 MB to 357.0 MB.
+Total: 16.703800 ms (FindLiveObjects: 1.106000 ms CreateObjectMapping: 0.524200 ms MarkObjects: 12.755300 ms  DeleteObjects: 1.901000 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\1\CatchIt\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/1/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 29.193 seconds
+	Project init time: 				27.244 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.193 seconds
+		Asset Database init time: 		0.865 seconds
+		Global illumination init time: 	0.011 seconds
+		Assemblies load time: 			9.530 seconds
+		Unity extensions init time: 	0.037 seconds
+		Asset Database refresh time: 	13.498 seconds
+	Scene opening time: 			1.682 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796576894624,"processId":17112,"projectLoad":29.1929889,"projectInit":27.2439118,"templateInit":0.0,"packageManagerInit":0.1928645,"assetDatabaseInit":0.8654049,"globalIlluminationInit":0.0106402,"assembliesLoad":9.5298268,"unityExtensionsInit":0.036765,"assetDatabaseRefresh":13.4977289,"sceneOpening":1.681742}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796576894625,"processId":17112,"editorVersion":"6000.6.9f1 (8c45277fb9c5)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Created GICache directory at C:/Users/1/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.030s, timestamps: [30.276 - 30.306]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "eT4c5-Ro"... (expires: 2026-12-06T18:23:47Z)
+Project ID request failed, Reason: Connection timed out after 5002 milliseconds (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/27ae1126-3be0-43af-a4a0-cf66c6b3fe7a", HTTP error code 0
+.[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=332706313be65464285293f0eb190fba): Total: 0.057 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Starting new worker id: 1 with log in C:/Users/1/CatchIt/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: fab195c0d40b41c4089d176ba6ad3da1 - Path: Assets/Scenes/CatchIt.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ed6c9357d44ff688858d94d228b730cc') in 0.1396037 seconds
+[Worker0] Imported GUID: 777b42cbb19be514b870e06d243b40bc - Path: Assets/Scripts/CatchItGameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e20f9b8197be85ecee0ff84bc048ce55') in 0.0235046 seconds
+SpriteAtlasPacking completed in 0.006049 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Worker ready: AssetImportWorkerHW1 1
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.515 seconds
+Domain Reload Profiling: 2396ms
+	BeginReloadAssembly (531ms)
+		DisableScriptedObjects (109ms)
+		CreateAndSetChildDomain (233ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (69ms)
+	LoadAllAssembliesAndSetupDomain (254ms)
+		LoadAssemblies (151ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1516ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (123ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (476ms)
+No restricted APIs configured; Validation skipped.
+Checking 18 assemblies for restricted APIs found 0 usage(s) in 4 ms
+Refreshing native plugins compatible for Editor in 2.74 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=7edb254b70d17c544929f1d608d5888e): Total: 3.577 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1790 ms
+		Asset DB Callback time: managed=518 ms, native=321 ms
+		Scripting: domain reloads=1, domain reload time=943 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=1132, non-scripts=1850
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.197ms
+	ApplyChangesToAssetFolders: 0.294ms
+	Collect global state as custom dependencies: 1.328ms
+	ProcessAssetsWithTransientArtifactChanges: 171.413ms
+	CategorizeAssets: 29.029ms
+	CompileScripts: 3.045ms
+	ImportOutOfDateAssets: 1529.475ms (1526.774ms without children)
+		UnloadImportedAssets: 1.643ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.629ms
+		ImportSchedulerStart: 0.411ms
+	PostProcessAllAssets: 832.226ms
+		AssemblyValidation.PostprocessAllAssets 21.802ms
+		PostprocessAssetsUpdateCachedIcon 15.500ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 14.874ms
+		PostProcessCallbackCreateDeferredMaterials 14.205ms
+		RaytracingShaderImportPostprocess 9.688ms
+		ShaderAssetModifiedCallback 8.739ms
+		ComputeShaderImportPostprocess 8.568ms
+		SpeedTreeImporter.PostprocessAllAssets 7.777ms
+		BlockShaderImporter.PostprocessAllAssets 3.296ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.998ms
+		XRBuildSystem.XRAssetImported 0.820ms
+		MonoPostProcessAllAssets: 514.868ms
+			SyncVS.PostprocessSyncProject 323.330ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 26.827ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 26.619ms
+			AssetPostprocessor.OnPostprocessAllAssets 26.215ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 25.191ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 20.505ms
+			AssetChangedListener.OnPostprocessAllAssets 13.389ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.480ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.995ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.539ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.818ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 1.533ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.061ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.764ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.615ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.608ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.538ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.497ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.430ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.402ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.387ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.381ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.309ms
+			AssetEvents.OnPostprocessAllAssets 0.297ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.296ms
+			AssetProcessor.OnPostprocessAllAssets 0.264ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.229ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.206ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.181ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.179ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.162ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.149ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.128ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.108ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.097ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.089ms
+	PostAssetChangesProfiler: 8.301ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.166ms
+	UnloadStreamsBegin: 1.628ms
+	PersistCurrentRevisions: 0.097ms
+	GenerateScriptTypeHashes: 1.377ms
+	GenerateScriptTypeSerializationHashes: 2.615ms
+	Untracked: 975.543ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.385 ms
+	Integration:            586.632 ms
+	Integration of assets:  1.107 ms
+	Thread Wait Time:       -0.719 ms
+	Total Operation Time:   600.404 ms
+Шесть видов предметов успешно созданы!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CatchItGameManager:Start () (at Assets/Scripts/CatchItGameManager.cs:87)
+
+(Filename: Assets/Scripts/CatchItGameManager.cs Line: 87)
+
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=eff4f92bd9b2b74419da91e23d11c61c): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Игра началась!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CatchItGameManager:StartGame () (at Assets/Scripts/CatchItGameManager.cs:148)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at ./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at ./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at ./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton (UnityEngine.InputSystem.UI.PointerModel/ButtonState&,UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:728)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer (UnityEngine.InputSystem.UI.PointerModel&) (at ./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:487)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process () (at ./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:2406)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+(Filename: Assets/Scripts/CatchItGameManager.cs Line: 148)
+
+Asset Pipeline Refresh (id=6ec01c7d8b9197449b48a8634433e3a6): Total: 0.003 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Scanning for USB devices : 2.292ms
+Scanning for USB devices : 2.926ms
+Scanning for USB devices : 2.352ms
+Scanning for USB devices : 2.717ms
+Scanning for USB devices : 2.633ms
+Scanning for USB devices : 2.491ms
+Scanning for USB devices : 2.316ms
+Scanning for USB devices : 2.382ms
+Scanning for USB devices : 2.306ms
+Scanning for USB devices : 3.166ms
+Scanning for USB devices : 3.540ms
+Scanning for USB devices : 2.366ms
+Asset Pipeline Refresh (id=de05172c472beb342b1bc081c326d374): Total: 0.017 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=66c1963001aae8e4eb3469c3a46f5f30): Total: 0.003 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f2bdb6401e3314e42a9b542c047cd46c): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 30632; Successful remaps: 16492
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout C:\Users\1\CatchIt\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/1/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-1-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-1 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000001F70, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000234C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004CB4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001F70, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000234C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004CB4, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4592
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796579373128,"processId":17112,"allocatedMemory":15167286,"memoryLabels":[{"Default":186437},{"Permanent":15516},{"NewDelete":68589},{"Thread":4200072},{"Manager":32925},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":853336},{"Material":132},{"GfxDevice":62824},{"Animation":952},{"Audio":320},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":33728},{"Input":45280},{"JobScheduler":264},{"TextLib":21846},{"Mono":48},{"ScriptingNativeRuntime":1291168},{"BaseObject":54352},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":7393},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":331257},{"StaticString":3808},{"Utility":2674378},{"Curl":204},{"PoolAlloc":2216},{"AI":80},{"TypeTree":17165},{"ScriptManager":19032},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7296},{"WebRequest":9480},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":1080},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":218},{"EditorUtility":130130},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4521606},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":37782},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":221},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3592},{"Windowing":456},{"Licensing":12915},{"AssetReference":32},{"IPCStream":32}]}
